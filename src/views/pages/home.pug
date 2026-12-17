@@ -1,13 +1,28 @@
-include ../includes/navigation.pug
+canvas#stage.stage
 
-main.page-main
-  section.hero
-    h1 Home Page
-    p Welcome to the starter boilerplate.
-    ul
-      li Vite development server
-      li Sass styling support
-      li Pug template structure
-    #image-block
+header.top
+  a.top__brand(href="/") Passage
+  p.top__note Eighteen photographs, four ways through
 
-include ../includes/footer.pug
+.chapter
+  p.chapter__number(data-number) 01
+  h1.chapter__title(data-title) Corridor
+  p.chapter__line(data-line) Walls on both sides
+
+nav.rail(data-rail aria-label="Rooms")
+
+p.hint Scroll to move. Hold to rush. Click a print to catch it.
+
+.focus
+  p.focus__frame(data-frame) Frame 01
+  p.focus__credit
+    | Photograph by&nbsp;
+    span(data-credit)
+  button.focus__close(type="button" data-close) Close
+
+.loader
+  p
+    span(data-percent) 0
+    | %
+
+p.fallback This page needs WebGL.
